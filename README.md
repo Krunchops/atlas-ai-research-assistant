@@ -268,9 +268,3 @@ python play.py
 ```
 
 ---
-
-## Author
-
-**Karan Chaudhary**
-
-Built as part of my AI Engineering journey focused on advanced agent systems, retrieval architectures, and production-grade AI workflows.
